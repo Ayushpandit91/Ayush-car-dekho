@@ -1,1 +1,53 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#d71920">
+  <meta name="description" content="Explore the complete Maruti Suzuki vehicle range and compare popular models.">
+  <title>Maruti Suzuki Vehicle Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#" aria-label="Satya's Maruti Suzuki home"><span class="brand-mark">S</span><span>MARUTI <strong>SUZUKI</strong></span></a>
+    <nav class="nav" aria-label="Main navigation"><a class="active" href="#vehicles">Vehicles</a><a href="#about">About</a></nav>
+  </header>
+  <main>
+    <section class="hero" id="vehicles">
+      <div class="hero-copy">
+        <p class="eyebrow">THE COMPLETE RANGE</p>
+        <h1>Find your drive.</h1>
+        <p class="hero-text">Explore Maruti Suzuki vehicles, compare key specifications and choose the one made for you.</p>
+        <a class="hero-action" href="#vehicleCatalog">Explore models <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-stat"><strong id="vehicleCount">13</strong><span>Vehicles</span></div>
+    </section>
+    <section class="catalogue" id="vehicleCatalog">
+      <div class="toolbar">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.35-4.35m2.35-5.15a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"/></svg>
+          <input id="searchInput" type="search" placeholder="Search by name or type" aria-label="Search vehicles">
+        </div>
+        <div class="filters" id="filters" aria-label="Vehicle filters"></div>
+      </div>
+      <div class="vehicle-grid" id="vehicleGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No vehicles match your search.</p>
+    </section>
+  </main>
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <article class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close details"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <div id="modalContent"></div>
+    </article>
+  </div>
+  <footer id="about">
+    <div class="brand footer-brand"><span class="brand-mark">S</span><span>MARUTI <strong>SUZUKI</strong></span></div>
+    <p>Vehicle information and international price conversions are illustrative only. Confirm current specifications, availability and local prices with an authorized dealer.</p>
+  </footer>
+  <script src="Scipt.js"></script>
+</body>
+</html>
